@@ -1,6 +1,6 @@
 ![Gustavo Bortolotti, automação em Python e análise de sistemas](assets/banner.png)
 
-Gosto de mexer com automação em Python e, quando sobra um tempo, de editar minhas partidas de Valorant. Aqui tem um pouco dos dois.
+Faço programas em Python e C, a maioria pra automatizar alguma tarefa. Aqui embaixo está o que cada um faz. Quando sobra um tempo, edito minhas partidas de Valorant.
 
 [Meu portfólio](https://silvaguh747-oss.github.io) · [Projetos](#projetos) · [English](#in-english)
 
@@ -26,7 +26,7 @@ Queria fechar o terminal e encontrar a mesma lista quando abrisse o programa de 
 
 [![Exercícios em C](assets/card-exercicios.png)](https://github.com/silvaguh747-oss/exercicios-c)
 
-Pra treinar laços e vetores, fiz programas curtos de tabuada, média de notas, par ou ímpar e busca pelo maior valor.
+Programas curtos de terminal: tabuada, média de notas, par ou ímpar e busca pelo maior valor de um vetor.
 
 <details>
 <summary>Como rodar os exemplos no PC</summary>
@@ -72,7 +72,7 @@ No PowerShell, abra o programa com `.\tarefas.exe`.
 
 ## O que quero testar agora
 
-Quero separar os clipes por mês e comparar o faturamento de um mês com o anterior. Na API, o próximo passo é incluir login. Em C, quero praticar alocação dinâmica na lista de tarefas.
+Quero separar os clipes por mês e comparar o faturamento de um mês com o anterior. Na API, o próximo passo é incluir login. Em C, quero passar a lista de tarefas pra alocação dinâmica.
 
 Estou aberto a oportunidades em automação, análise de sistemas e desenvolvimento.
 
@@ -80,4 +80,4 @@ Estou aberto a oportunidades em automação, análise de sistemas e desenvolvime
 
 ### In English
 
-I'm Gustavo, from Brazil, and I'm doing a degree in Systems Analysis and Development. My projects are in Python and C: a file organizer for my gameplay clips, a sales report script and a small help desk API, all with sample data. I built them with AI assistance, as each README says. I'm looking for work in automation, systems analysis or software development. My English is basic.
+I'm Gustavo, from Brazil. I write programs in Python and C: a file organizer for my gameplay clips, a sales report script and a small help desk API, all with sample data. I built them with AI assistance, as each README says. I'm looking for work in automation, systems analysis or software development. My English is basic.
