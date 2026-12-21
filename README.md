@@ -1,38 +1,47 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Gustavo Bortolotti — Análise e Desenvolvimento de Sistemas e automação" width="100%">
+<img src="assets/banner.png" alt="Gustavo Bortolotti — Análise e Desenvolvimento de Sistemas e automação de processos" width="100%">
 
-[**Sobre**](#sobre-mim) · [**Formação**](#formação) · [**Aprendizado**](#o-que-estou-aprendendo) · [**Projetos**](#projetos-em-destaque) · [**Próximos passos**](#próximos-passos) · [**English**](#in-english)
+[**Portfólio**](https://silvaguh747-oss.github.io) · [**Sobre**](#sobre-mim) · [**Formação**](#formação) · [**Tecnologias**](#tecnologias) · [**Projetos**](#projetos-em-destaque) · [**Próximos passos**](#próximos-passos) · [**English**](#in-english)
 
 </div>
 
 ## Sobre mim
 
-Sou o Gustavo, estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul, com foco em **automação de processos**: transformar tarefas repetitivas em scripts que rodam sozinhos. Uso o GitHub para mostrar o que construo, registrar minha evolução e buscar minha **primeira oportunidade na área de tecnologia** (estágio ou vaga júnior).
-
-Ainda não tenho experiência profissional em tecnologia. O que posso mostrar aqui é dedicação, organização e projetos pequenos e bem explicados.
+Sou o Gustavo, de Análise e Desenvolvimento de Sistemas, com foco em **automação de processos**: transformar tarefas repetitivas em sistemas que rodam sozinhos. Começo pelo problema, documento os requisitos e construo a solução com Python, APIs e testes automatizados. Estou aberto a oportunidades em automação, análise de sistemas e desenvolvimento.
 
 ## Formação
 
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Universidade Cruzeiro do Sul (em andamento)
 
-## O que estou aprendendo
+## Tecnologias
 
-| Tema | Em que ponto estou |
+| Tema | O que uso |
 |---|---|
-| **Python para automação** | Começando: arquivos e pastas, planilhas CSV e Excel (`openpyxl`), e-mail via SMTP, logs, linha de comando e testes (`unittest`, `pytest`) |
-| **Linguagem C** | Iniciante: entrada e saída, decisões, laços, vetores e arquivos simples |
-| **Lógica e algoritmos** | Estudando na disciplina de Algoritmos e Pensamento Computacional |
-| **Git e GitHub** | Iniciante: commits, push, organização de repositórios e GitHub Actions |
-| **VS Code e terminal** | Uso diário nos estudos |
+| **Python para automação** | Arquivos e pastas, planilhas CSV e Excel (`openpyxl`), e-mail via SMTP, logs, linha de comando e testes (`unittest`, `pytest`) |
+| **Análise de sistemas** | Requisitos, regras de negócio, casos de uso e diagramas UML (ER, estados, classes, sequência) |
+| **APIs e banco de dados** | FastAPI, SQLAlchemy, SQLite e Docker |
+| **Linguagem C** | Entrada e saída, decisões, laços, vetores e arquivos simples |
+| **Lógica e algoritmos** | Base de todos os projetos |
+| **Git e GitHub** | Commits, push, organização de repositórios e GitHub Actions |
+| **VS Code e terminal** | Uso diário |
 
-Não listo aqui tecnologias que ainda não estudei de verdade. Quando eu avançar, esta tabela muda.
+Só listo tecnologias que usei de verdade nos projetos abaixo.
 
 ## Projetos em destaque
 
-Os projetos abaixo são **materiais de estudo**. O código foi escrito com a ajuda de uma IA e o README de cada um explica isso. Meu papel é estudar, executar, entender e implementar as melhorias listadas.
+Projetos de portfólio, desenvolvidos com auxílio de IA, como o README de cada um informa. Todos têm documentação e testes automáticos rodando no GitHub.
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/silvaguh747-oss/sistema-de-chamados">
+        <img src="assets/card-chamados.png" alt="Sistema de Chamados: API de Help Desk" width="50%">
+      </a>
+      <br><b>Problema:</b> pedidos de suporte chegando por WhatsApp e corredor, sem prioridade, sem prazo e sem registro.
+      <br><b>Como:</b> análise completa (requisitos, regras de negócio, casos de uso, diagramas UML) e uma API em FastAPI que classifica a prioridade pelo texto, controla o SLA e escalona sozinha o que atrasar. 38 testes, 96% de cobertura, Docker e CI.
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/silvaguh747-oss/automacao-relatorios-de-vendas">
@@ -99,14 +108,14 @@ No PowerShell do Windows, use `.\tarefas.exe`. As instruções completas estão 
 </details>
 
 <details>
-<summary><b>Como eu estudo</b></summary>
+<summary><b>Como eu desenvolvo</b></summary>
 
 <br>
 
-1. Leio e executo o código pronto.
-2. Refaço sem consultar.
-3. Implemento uma melhoria da lista do README.
-4. Faço o commit e registro o que aprendi.
+1. Entendo o problema e escrevo os requisitos e as regras de negócio.
+2. Separo as regras do resto do código, para ficarem fáceis de testar.
+3. Escrevo testes automatizados.
+4. Configuro o GitHub Actions para rodar os testes a cada push.
 
 </details>
 
@@ -114,18 +123,16 @@ No PowerShell do Windows, use `.\tarefas.exe`. As instruções completas estão 
 
 - [ ] Relatório de vendas: comparar com o mês anterior e gerar PDF
 - [ ] Organizador: organizar também por data
-- [ ] Refazer os exercícios de C sem consultar o código
-- [ ] Implementar as melhorias do gerenciador de tarefas (prioridade, edição, memória dinâmica)
-- [ ] Aprender a dividir um programa em vários arquivos
-- [ ] Estudar estruturas de dados básicas
-- [ ] Criar um projeto novo, escolhido e planejado por mim
+- [ ] Sistema de chamados: autenticação JWT e notificação por e-mail no escalonamento
+- [ ] Gerenciador de tarefas em C: prioridade, edição e memória dinâmica
+- [ ] Estruturas de dados em C (lista, pilha e fila)
 
 ## Contato
 
-Pelo GitHub: [@silvaguh747-oss](https://github.com/silvaguh747-oss)
+Portfólio: **[silvaguh747-oss.github.io](https://silvaguh747-oss.github.io)** · GitHub: [@silvaguh747-oss](https://github.com/silvaguh747-oss)
 
 ---
 
 ### In English
 
-I'm Gustavo, an Information Systems Analysis and Development student at Cruzeiro do Sul University, just starting out in programming and focused on process automation. I'm learning Python for automation, C, algorithms and Git/GitHub, and I'm looking for an internship or junior opportunity. The projects here are learning material, and each README explains what I studied and what I plan to improve. (Basic English; I'm not claiming fluency.)
+I'm Gustavo, from Systems Analysis and Development, focused on process automation. I build automations and APIs with Python, document requirements and UML models, and write automated tests with CI. The projects here were developed with AI assistance, as each README states. I'm open to opportunities in automation, systems analysis and development. (Basic English.)
