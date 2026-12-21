@@ -1,6 +1,6 @@
 ![Gustavo Bortolotti, automação em Python e análise de sistemas](assets/banner.png)
 
-Faço Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul. Gosto de mexer com automação em Python e, quando sobra um tempo, de editar minhas partidas de Valorant. Aqui tem um pouco dos dois.
+Gosto de mexer com automação em Python e, quando sobra um tempo, de editar minhas partidas de Valorant. Aqui tem um pouco dos dois.
 
 [Meu portfólio](https://silvaguh747-oss.github.io) · [Projetos](#projetos) · [English](#in-english)
 
