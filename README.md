@@ -20,7 +20,7 @@ Ainda não tenho experiência profissional em tecnologia. O que posso mostrar aq
 
 | Tema | Em que ponto estou |
 |---|---|
-| **Python para automação** | Começando: arquivos e pastas, logs, linha de comando e testes com `unittest` |
+| **Python para automação** | Começando: arquivos e pastas, planilhas CSV e Excel (`openpyxl`), e-mail via SMTP, logs, linha de comando e testes (`unittest`, `pytest`) |
 | **Linguagem C** | Iniciante: entrada e saída, decisões, laços, vetores e arquivos simples |
 | **Lógica e algoritmos** | Estudando na disciplina de Algoritmos e Pensamento Computacional |
 | **Git e GitHub** | Iniciante: commits, push, organização de repositórios e GitHub Actions |
@@ -34,12 +34,19 @@ Os projetos abaixo são **materiais de estudo**. O código foi escrito com a aju
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/silvaguh747-oss/automacao-relatorios-de-vendas">
+        <img src="assets/card-relatorios.png" alt="Automação de relatórios de vendas em Python">
+      </a>
+      <br><b>Problema:</b> juntar planilhas de vendas todo mês e montar relatório à mão é lento e dá erro.
+      <br><b>Como:</b> lê CSV e Excel, valida e ignora linhas com erro, gera relatório em Excel (com gráficos) e HTML e envia por e-mail. Tem 18 testes e CI no Linux e Windows.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/silvaguh747-oss/automacao-organizador-de-arquivos">
-        <img src="assets/card-automacao.png" alt="Organizador automático de arquivos em Python" width="50%">
+        <img src="assets/card-automacao.png" alt="Organizador automático de arquivos em Python">
       </a>
       <br><b>Problema:</b> a pasta de Downloads vira bagunça e organizar à mão é repetitivo.
-      <br><b>Como:</b> script Python que separa os arquivos por tipo, grava log, tem modo de simulação, roda por agendamento e tem testes automáticos no GitHub Actions.
+      <br><b>Como:</b> separa os arquivos por tipo, grava log, tem modo de simulação, pode ser desfeito e roda por agendamento.
     </td>
   </tr>
   <tr>
@@ -64,6 +71,14 @@ Os projetos abaixo são **materiais de estudo**. O código foi escrito com a aju
 <summary><b>Como executar os projetos</b></summary>
 
 <br>
+
+**Relatórios de vendas (Python):**
+
+```bash
+pip install -e .
+python exemplos/gerar_dados.py
+python -m relatorios exemplos/vendas --saida saida
+```
 
 **Organizador de arquivos (Python):**
 
@@ -97,8 +112,8 @@ No PowerShell do Windows, use `.\tarefas.exe`. As instruções completas estão 
 
 ## Próximos passos
 
-- [ ] Implementar a opção `--desfazer` no organizador de arquivos
-- [ ] Criar uma segunda automação (ex.: gerar relatório a partir de uma planilha)
+- [ ] Relatório de vendas: comparar com o mês anterior e gerar PDF
+- [ ] Organizador: organizar também por data
 - [ ] Refazer os exercícios de C sem consultar o código
 - [ ] Implementar as melhorias do gerenciador de tarefas (prioridade, edição, memória dinâmica)
 - [ ] Aprender a dividir um programa em vários arquivos
