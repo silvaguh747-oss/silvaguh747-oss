@@ -17,8 +17,8 @@
   <rect x="80" y="86" width="64" height="5" rx="2.5" fill="url(#g)"/>
   <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
     <text x="80" y="165" font-size="60" font-weight="700" fill="#f0f6fc">Gustavo Bortolotti</text>
-    <text x="80" y="212" font-size="26" fill="#c9d1d9">Estudante de Análise e Desenvolvimento de Sistemas</text>
-    <text x="80" y="252" font-size="20" fill="#22d3ee" fill-opacity="0.9">Cruzeiro do Sul  ·  Aprendendo C, Git e GitHub</text>
+    <text x="80" y="212" font-size="26" fill="#c9d1d9">Análise e Desenvolvimento de Sistemas  ·  Automação</text>
+    <text x="80" y="252" font-size="20" fill="#22d3ee" fill-opacity="0.9">Python  ·  C  ·  Git  ·  Cruzeiro do Sul</text>
   </g>
   <g transform="translate(941 1) scale(0.62)">
     <path d="M355.6 172.4 A130 130 0 1 0 386 256 L316 256" transform="translate(0 0)" fill="none" stroke="url(#g)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>

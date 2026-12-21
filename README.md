@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Gustavo Bortolotti — estudante de Análise e Desenvolvimento de Sistemas" width="100%">
+<img src="assets/banner.png" alt="Gustavo Bortolotti — Análise e Desenvolvimento de Sistemas e automação" width="100%">
 
 [**Sobre**](#sobre-mim) · [**Formação**](#formação) · [**Aprendizado**](#o-que-estou-aprendendo) · [**Projetos**](#projetos-em-destaque) · [**Próximos passos**](#próximos-passos) · [**English**](#in-english)
 
@@ -8,7 +8,7 @@
 
 ## Sobre mim
 
-Sou o Gustavo, estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul. Estou no começo da minha trajetória em programação e uso o GitHub para organizar o que estudo, registrar minha evolução e buscar minha **primeira oportunidade na área de tecnologia** (estágio ou vaga júnior).
+Sou o Gustavo, estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul, com foco em **automação de processos**: transformar tarefas repetitivas em scripts que rodam sozinhos. Uso o GitHub para mostrar o que construo, registrar minha evolução e buscar minha **primeira oportunidade na área de tecnologia** (estágio ou vaga júnior).
 
 Ainda não tenho experiência profissional em tecnologia. O que posso mostrar aqui é dedicação, organização e projetos pequenos e bem explicados.
 
@@ -20,9 +20,10 @@ Ainda não tenho experiência profissional em tecnologia. O que posso mostrar aq
 
 | Tema | Em que ponto estou |
 |---|---|
+| **Python para automação** | Começando: arquivos e pastas, logs, linha de comando e testes com `unittest` |
 | **Linguagem C** | Iniciante: entrada e saída, decisões, laços, vetores e arquivos simples |
 | **Lógica e algoritmos** | Estudando na disciplina de Algoritmos e Pensamento Computacional |
-| **Git e GitHub** | Iniciante: commits, push e organização de repositórios |
+| **Git e GitHub** | Iniciante: commits, push, organização de repositórios e GitHub Actions |
 | **VS Code e terminal** | Uso diário nos estudos |
 
 Não listo aqui tecnologias que ainda não estudei de verdade. Quando eu avançar, esta tabela muda.
@@ -32,6 +33,15 @@ Não listo aqui tecnologias que ainda não estudei de verdade. Quando eu avança
 Os projetos abaixo são **materiais de estudo**. O código foi escrito com a ajuda de uma IA e o README de cada um explica isso. Meu papel é estudar, executar, entender e implementar as melhorias listadas.
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/silvaguh747-oss/automacao-organizador-de-arquivos">
+        <img src="assets/card-automacao.png" alt="Organizador automático de arquivos em Python" width="50%">
+      </a>
+      <br><b>Problema:</b> a pasta de Downloads vira bagunça e organizar à mão é repetitivo.
+      <br><b>Como:</b> script Python que separa os arquivos por tipo, grava log, tem modo de simulação, roda por agendamento e tem testes automáticos no GitHub Actions.
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/silvaguh747-oss/gerenciador-de-tarefas-c">
@@ -55,7 +65,14 @@ Os projetos abaixo são **materiais de estudo**. O código foi escrito com a aju
 
 <br>
 
-Com o compilador GCC instalado, dentro da pasta de cada projeto:
+**Organizador de arquivos (Python):**
+
+```bash
+python organizador.py ~/Downloads             # simula
+python organizador.py ~/Downloads --executar  # organiza de verdade
+```
+
+**Projetos em C**, com o compilador GCC instalado, dentro da pasta de cada projeto:
 
 ```bash
 gcc -Wall -Wextra -o tarefas tarefas.c
@@ -80,6 +97,8 @@ No PowerShell do Windows, use `.\tarefas.exe`. As instruções completas estão 
 
 ## Próximos passos
 
+- [ ] Implementar a opção `--desfazer` no organizador de arquivos
+- [ ] Criar uma segunda automação (ex.: gerar relatório a partir de uma planilha)
 - [ ] Refazer os exercícios de C sem consultar o código
 - [ ] Implementar as melhorias do gerenciador de tarefas (prioridade, edição, memória dinâmica)
 - [ ] Aprender a dividir um programa em vários arquivos
@@ -94,4 +113,4 @@ Pelo GitHub: [@silvaguh747-oss](https://github.com/silvaguh747-oss)
 
 ### In English
 
-I'm Gustavo, an Information Systems Analysis and Development student at Cruzeiro do Sul University, just starting out in programming. I'm learning C, algorithms and Git/GitHub, and I'm looking for an internship or junior opportunity. The projects here are learning material, and each README explains what I studied and what I plan to improve. (Basic English; I'm not claiming fluency.)
+I'm Gustavo, an Information Systems Analysis and Development student at Cruzeiro do Sul University, just starting out in programming and focused on process automation. I'm learning Python for automation, C, algorithms and Git/GitHub, and I'm looking for an internship or junior opportunity. The projects here are learning material, and each README explains what I studied and what I plan to improve. (Basic English; I'm not claiming fluency.)
