@@ -1,122 +1,83 @@
-<div align="center">
+![Gustavo Bortolotti, automação em Python e análise de sistemas](assets/banner.png)
 
-<img src="assets/banner.png" alt="Gustavo Bortolotti — Análise e Desenvolvimento de Sistemas e automação de processos" width="100%">
+Faço Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul. Gosto de mexer com automação em Python e, quando sobra um tempo, de editar minhas partidas de Valorant. Aqui tem um pouco dos dois.
 
-[Portfólio](https://silvaguh747-oss.github.io) · [Projetos](#projetos) · [English](#in-english)
-
-</div>
-
-## Sobre mim
-
-Meu nome é Gustavo. Gosto de automatizar tarefas repetitivas, e é isso que mais aparece nos meus projetos: scripts em Python, uma API com FastAPI e testes automatizados. Antes de programar, tento entender bem o problema e escrever os requisitos. Costumo separar as regras de negócio do resto do código, para conseguir testar com mais facilidade.
-
-Estou procurando oportunidades em automação, análise de sistemas ou desenvolvimento.
-
-## Formação
-
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Universidade Cruzeiro do Sul (em andamento)
-
-## Tecnologias
-
-| Tema | O que uso |
-|---|---|
-| **Python para automação** | Arquivos e pastas, planilhas CSV e Excel (`openpyxl`), e-mail via SMTP, logs, linha de comando e testes (`unittest`, `pytest`) |
-| **Análise de sistemas** | Requisitos, regras de negócio, casos de uso e diagramas UML (ER, estados, classes, sequência) |
-| **APIs e banco de dados** | FastAPI, SQLAlchemy, SQLite e Docker |
-| **Linguagem C** | Entrada e saída, decisões, laços, vetores e arquivos simples |
-| **Git e GitHub** | Commits, push, organização de repositórios e GitHub Actions |
-
-Tudo isso aparece em algum dos projetos abaixo.
+[Meu portfólio](https://silvaguh747-oss.github.io) · [Projetos](#projetos) · [English](#in-english)
 
 ## Projetos
 
-Fiz esses projetos com auxílio de IA, e isso está escrito no README de cada um. Os projetos em Python têm testes automáticos rodando no GitHub a cada push.
+[![Sistema de chamados](assets/card-chamados.png)](https://github.com/silvaguh747-oss/sistema-de-chamados)
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/silvaguh747-oss/sistema-de-chamados">
-        <img src="assets/card-chamados.png" alt="Sistema de Chamados: API de Help Desk" width="50%">
-      </a>
-      <br>API de help desk em FastAPI, pensada para o pedido de suporte que chega pelo WhatsApp ou no corredor e se perde. Ela define a prioridade pelo texto, controla o prazo (SLA) e sobe a prioridade do que atrasar. Antes do código fiz a análise: requisitos, regras de negócio, casos de uso e UML. 38 testes, 96% de cobertura, Docker e CI.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/silvaguh747-oss/automacao-relatorios-de-vendas">
-        <img src="assets/card-relatorios.png" alt="Automação de relatórios de vendas em Python">
-      </a>
-      <br>Junta as planilhas de vendas (CSV e Excel), deixa de fora as linhas com erro e gera o relatório em Excel, com gráficos, e em HTML. Se quiser, já manda por e-mail. 18 testes, com CI no Linux e no Windows.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/silvaguh747-oss/automacao-organizador-de-arquivos">
-        <img src="assets/card-automacao.png" alt="Organizador automático de arquivos em Python">
-      </a>
-      <br>Arruma a pasta de Downloads separando os arquivos por tipo. Por padrão ele só simula. Grava log, dá para desfazer e dá para agendar.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/silvaguh747-oss/gerenciador-de-tarefas-c">
-        <img src="assets/card-gerenciador.png" alt="Gerenciador de Tarefas em C">
-      </a>
-      <br>Lista de tarefas no terminal, em C. Cada tarefa é uma <code>struct</code> e tudo fica salvo em arquivo de texto, então nada se perde quando o programa fecha.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/silvaguh747-oss/exercicios-c">
-        <img src="assets/card-exercicios.png" alt="Exercícios em C">
-      </a>
-      <br>Programas curtos em C: média de notas, tabuada, maior valor de um vetor e par ou ímpar.
-    </td>
-  </tr>
-</table>
+O que acontece se o sistema ficar fora do ar por mais de quatro horas? Já é um chamado crítico, então subir a prioridade não resolve. Na API que fiz com FastAPI e SQLite, cada novo atraso fica registrado, mesmo quando a prioridade continua a mesma.
+
+[Como testar com dois chamados vencidos](https://github.com/silvaguh747-oss/sistema-de-chamados#dois-chamados-que-já-passaram-do-prazo) · [Regras em Python](https://github.com/silvaguh747-oss/sistema-de-chamados/blob/main/app/regras.py) · [Diagramas](https://github.com/silvaguh747-oss/sistema-de-chamados/blob/main/docs/04-modelagem.md)
+
+[![Relatórios de vendas](assets/card-relatorios.png)](https://github.com/silvaguh747-oss/automacao-relatorios-de-vendas)
+
+Na planilha de novembro, deixei uma data impossível e um teclado sem quantidade. O script junta as vendas dos três meses e mostra onde estão os dois erros. [Dá pra ver o resultado aqui.](https://github.com/silvaguh747-oss/automacao-relatorios-de-vendas/blob/main/docs/relatorio-html.png)
+
+[![Organizador de arquivos](assets/card-automacao.png)](https://github.com/silvaguh747-oss/automacao-organizador-de-arquivos)
+
+É aqui que entram os clipes. Se já tem um `ascent-1v3.mp4` na pasta de vídeos, o próximo vira `ascent-1v3 (1).mp4`. Deixei a simulação como padrão pra poder conferir os nomes antes de mover os arquivos.
+
+[![Gerenciador de tarefas em C](assets/card-gerenciador.png)](https://github.com/silvaguh747-oss/gerenciador-de-tarefas-c)
+
+Queria fechar o terminal e encontrar a mesma lista quando abrisse o programa de novo. Usei uma `struct` por tarefa e gravei a lista em um arquivo de texto.
+
+[![Exercícios em C](assets/card-exercicios.png)](https://github.com/silvaguh747-oss/exercicios-c)
+
+Pra treinar laços e vetores, fiz programas curtos de tabuada, média de notas, par ou ímpar e busca pelo maior valor.
 
 <details>
-<summary><b>Como executar os projetos</b></summary>
+<summary>Como rodar os exemplos no PC</summary>
 
-<br>
+Abra o terminal na pasta de cada repositório. Para a API e os relatórios, uso um ambiente virtual por projeto.
 
-**Relatórios de vendas (Python):**
+**Chamados** · Python 3.11 ou mais recente
 
 ```bash
-pip install -e .
+python -m pip install -e ".[dev]"
+python -m scripts.popular_dados
+python -m uvicorn app.main:app --reload
+```
+
+Depois, abra [localhost:8000/docs](http://localhost:8000/docs).
+
+**Vendas** · Python 3.10 ou mais recente
+
+```bash
+python -m pip install -e .
 python exemplos/gerar_dados.py
 python -m relatorios exemplos/vendas --saida saida
 ```
 
-**Organizador de arquivos (Python):**
+**Organizador** · Python 3.9 ou mais recente
 
 ```bash
-python organizador.py ~/Downloads             # simula
-python organizador.py ~/Downloads --executar  # organiza de verdade
+python organizador.py "~/Downloads"
 ```
 
-**Projetos em C**, com o compilador GCC instalado, dentro da pasta de cada projeto:
+O comando grava o log sem mover os arquivos. Acrescente `--executar` depois de conferir a simulação.
+
+**Gerenciador de tarefas** · GCC
 
 ```bash
 gcc -Wall -Wextra -o tarefas tarefas.c
 ./tarefas
 ```
 
-No PowerShell do Windows, use `.\tarefas.exe`. As instruções completas estão no README de cada repositório.
+No PowerShell, abra o programa com `.\tarefas.exe`.
 
 </details>
 
+## O que quero testar agora
 
-## Próximos passos
+Quero separar os clipes por mês e comparar o faturamento de um mês com o anterior. Na API, o próximo passo é incluir login. Em C, quero praticar alocação dinâmica na lista de tarefas.
 
-- [ ] Relatório de vendas: comparar com o mês anterior e gerar PDF
-- [ ] Organizador: organizar também por data
-- [ ] Sistema de chamados: autenticação JWT e notificação por e-mail no escalonamento
-- [ ] Gerenciador de tarefas em C: prioridade, edição e memória dinâmica
-- [ ] Estruturas de dados em C (lista, pilha e fila)
+Estou aberto a oportunidades em automação, análise de sistemas e desenvolvimento.
 
-## Contato
-
-Portfólio: **[silvaguh747-oss.github.io](https://silvaguh747-oss.github.io)** · GitHub: [@silvaguh747-oss](https://github.com/silvaguh747-oss)
-
----
+*Fiz esses projetos com auxílio de IA, e isso está escrito no README de cada um. Os três em Python têm testes no GitHub Actions.*
 
 ### In English
 
-I'm Gustavo, from Brazil. My projects are mostly about process automation with Python: scripts, a small API, automated tests and CI. I also like writing requirements and UML before coding. These projects were built with AI assistance, as each README says. I'm looking for opportunities in automation, systems analysis or development. (My English is basic.)
+I'm Gustavo, from Brazil, and I'm doing a degree in Systems Analysis and Development. My projects are in Python and C: a file organizer for my gameplay clips, a sales report script and a small help desk API, all with sample data. I built them with AI assistance, as each README says. I'm looking for work in automation, systems analysis or software development. My English is basic.

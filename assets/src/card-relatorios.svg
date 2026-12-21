@@ -1,22 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
-  </defs>
-  <rect width="640" height="300" fill="#0d1117"/>
-  <rect x="1.5" y="1.5" width="637" height="297" rx="16" fill="#161b22" stroke="#30363d" stroke-width="3"/>
-  <rect x="1.5" y="40" width="6" height="220" rx="3" fill="url(#g)"/>
-  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
-    <text x="40" y="62" font-size="14" font-weight="600" letter-spacing="2" fill="#22d3ee">AUTOMAÇÃO</text>
-    <text x="40" y="118" font-size="34" font-weight="700" fill="#f0f6fc">Relatórios de Vendas</text>
-    <text x="40" y="162" font-size="20" fill="#c9d1d9">Junta planilhas CSV e Excel, valida os</text>
-    <text x="40" y="190" font-size="20" fill="#c9d1d9">dados e gera relatório com gráficos.</text>
-    <rect x="40" y="228" width="84" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="82" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">Python</text>
-    <rect x="136" y="228" width="72" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="172" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">Excel</text>
-    <rect x="220" y="228" width="72" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="256" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">pytest</text>
-    <rect x="304" y="228" width="72" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="340" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">e-mail</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 124" width="1280" height="124" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="1280" height="124" fill="#121e30"/>
+<g transform="translate(36 27) scale(5)" shape-rendering="crispEdges">
+<path fill="#55dfee" d="M13 0h1v1h-1ZM14 0h1v1h-1ZM13 1h1v1h-1ZM14 1h1v1h-1ZM13 2h1v1h-1ZM14 2h1v1h-1ZM13 3h1v1h-1ZM14 3h1v1h-1ZM13 4h1v1h-1ZM14 4h1v1h-1ZM13 5h1v1h-1ZM14 5h1v1h-1ZM5 6h1v1h-1ZM6 6h1v1h-1ZM13 6h1v1h-1ZM14 6h1v1h-1ZM5 7h1v1h-1ZM6 7h1v1h-1ZM13 7h1v1h-1ZM14 7h1v1h-1ZM5 8h1v1h-1ZM6 8h1v1h-1ZM13 8h1v1h-1ZM14 8h1v1h-1ZM5 9h1v1h-1ZM6 9h1v1h-1ZM13 9h1v1h-1ZM14 9h1v1h-1ZM5 10h1v1h-1ZM6 10h1v1h-1ZM13 10h1v1h-1ZM14 10h1v1h-1ZM5 11h1v1h-1ZM6 11h1v1h-1ZM13 11h1v1h-1ZM14 11h1v1h-1Z"/>
+<path fill="#5b93ee" d="M9 3h1v1h-1ZM10 3h1v1h-1ZM9 4h1v1h-1ZM10 4h1v1h-1ZM9 5h1v1h-1ZM10 5h1v1h-1ZM9 6h1v1h-1ZM10 6h1v1h-1ZM9 7h1v1h-1ZM10 7h1v1h-1ZM9 8h1v1h-1ZM10 8h1v1h-1ZM9 9h1v1h-1ZM10 9h1v1h-1ZM9 10h1v1h-1ZM10 10h1v1h-1ZM9 11h1v1h-1ZM10 11h1v1h-1ZM0 13h1v1h-1ZM1 13h1v1h-1ZM2 13h1v1h-1ZM3 13h1v1h-1ZM4 13h1v1h-1ZM5 13h1v1h-1ZM6 13h1v1h-1ZM7 13h1v1h-1ZM8 13h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1ZM13 13h1v1h-1ZM14 13h1v1h-1ZM15 13h1v1h-1Z"/>
+<path fill="#ffbf76" d="M1 9h1v1h-1ZM2 9h1v1h-1ZM1 10h1v1h-1ZM2 10h1v1h-1ZM1 11h1v1h-1ZM2 11h1v1h-1Z"/>
+</g>
+<text x="148" y="79" font-size="44" font-weight="700" letter-spacing="-1" fill="#f1f6ff">Relatórios de vendas</text>
+<text text-anchor="end" x="1140" y="76" font-size="27" font-weight="400" letter-spacing="0" fill="#b9cce3">Python / Excel</text>
+<path d="M1192 78l28-28m-26 0h26v26" stroke="#55dfee" stroke-width="4" fill="none"/>
 </svg>

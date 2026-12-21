@@ -1,20 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
-  </defs>
-  <rect width="640" height="300" fill="#0d1117"/>
-  <rect x="1.5" y="1.5" width="637" height="297" rx="16" fill="#161b22" stroke="#30363d" stroke-width="3"/>
-  <rect x="1.5" y="40" width="6" height="220" rx="3" fill="url(#g)"/>
-  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
-    <text x="40" y="62" font-size="14" font-weight="600" letter-spacing="2" fill="#22d3ee">FUNDAMENTOS EM C</text>
-    <text x="40" y="118" font-size="34" font-weight="700" fill="#f0f6fc">Exercícios em C</text>
-    <text x="40" y="162" font-size="20" fill="#c9d1d9">Programas curtos para praticar entrada de</text>
-    <text x="40" y="190" font-size="20" fill="#c9d1d9">dados, decisões, laços e vetores.</text>
-    <rect x="40" y="228" width="44" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="62" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">C</text>
-    <rect x="96" y="228" width="70" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="131" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">laços</text>
-    <rect x="178" y="228" width="84" height="30" rx="15" fill="#0d1117" stroke="#30363d"/>
-    <text x="220" y="249" font-size="16" fill="#e6edf3" text-anchor="middle">vetores</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 124" width="1280" height="124" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="1280" height="124" fill="#121e30"/>
+<g transform="translate(36 27) scale(5)" shape-rendering="crispEdges">
+<path fill="#55dfee" d="M9 0h1v1h-1ZM10 0h1v1h-1ZM9 1h1v1h-1ZM10 1h1v1h-1ZM8 2h1v1h-1ZM9 2h1v1h-1ZM8 3h1v1h-1ZM9 3h1v1h-1ZM8 4h1v1h-1ZM9 4h1v1h-1ZM7 5h1v1h-1ZM8 5h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM7 7h1v1h-1ZM8 7h1v1h-1ZM6 8h1v1h-1ZM7 8h1v1h-1ZM6 9h1v1h-1ZM7 9h1v1h-1ZM6 10h1v1h-1ZM7 10h1v1h-1ZM5 11h1v1h-1ZM6 11h1v1h-1ZM5 12h1v1h-1ZM6 12h1v1h-1ZM5 13h1v1h-1ZM6 13h1v1h-1Z"/>
+<path fill="#5b93ee" d="M3 3h1v1h-1ZM4 3h1v1h-1ZM11 3h1v1h-1ZM12 3h1v1h-1ZM2 4h1v1h-1ZM3 4h1v1h-1ZM12 4h1v1h-1ZM13 4h1v1h-1ZM1 5h1v1h-1ZM2 5h1v1h-1ZM13 5h1v1h-1ZM14 5h1v1h-1ZM0 6h1v1h-1ZM1 6h1v1h-1ZM14 6h1v1h-1ZM15 6h1v1h-1ZM0 7h1v1h-1ZM1 7h1v1h-1ZM14 7h1v1h-1ZM15 7h1v1h-1ZM1 8h1v1h-1ZM2 8h1v1h-1ZM13 8h1v1h-1ZM14 8h1v1h-1ZM2 9h1v1h-1ZM3 9h1v1h-1ZM12 9h1v1h-1ZM13 9h1v1h-1ZM3 10h1v1h-1ZM4 10h1v1h-1ZM11 10h1v1h-1ZM12 10h1v1h-1Z"/>
+</g>
+<text x="148" y="79" font-size="44" font-weight="700" letter-spacing="-1" fill="#f1f6ff">Exercícios em C</text>
+<text text-anchor="end" x="1140" y="76" font-size="27" font-weight="400" letter-spacing="0" fill="#b9cce3">Lógica / Vetores</text>
+<path d="M1192 78l28-28m-26 0h26v26" stroke="#55dfee" stroke-width="4" fill="none"/>
 </svg>
